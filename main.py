@@ -6,6 +6,7 @@ zone, and an author who decided to believe it.
 
 import os
 
+# The calendar lied first; believing it was the easy part.
 EXCUSE = (
     "My calendar moved the deadline to a time zone where it is "
     "still last Thursday, and I chose to believe it."
